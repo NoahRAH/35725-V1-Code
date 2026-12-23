@@ -1,4 +1,5 @@
-import static com.pedropathing.api.Paths.*;
+package org.firstinspires.ftc.teamcode;
+
 import static com.pedropathing.ivy.Scheduler.schedule;
 import static com.pedropathing.ivy.commands.Commands.*;
 import static com.pedropathing.ivy.groups.Groups.parallel;
@@ -59,9 +60,7 @@ public class ThreeTipAuton  extends LinearOpMode {
     // --- Turret (copy these from CompetitionTeleOp) ---
     private static final double TURRET_OFFSET_X = 0.0;
     private static final double TURRET_OFFSET_Y = 0.0;
-    private static final double SERVO_RANGE_DEG = 477.273;
-    private static final double TURRET_GEAR_RATIO = (20.0 / 8.0) * (35.0 / 66.0);
-    private static final double TURRET_RANGE_DEG = SERVO_RANGE_DEG * TURRET_GEAR_RATIO;
+    private static final double TURRET_RANGE_DEG = 477.273;
     private static final double TURRET_FORWARD_POS = 0.586;
     private static final double TURRET_DIRECTION = 1.0;
     private static final double TURRET_MIN_POS = 0.133;

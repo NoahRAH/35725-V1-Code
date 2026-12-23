@@ -1,3 +1,5 @@
+package org.firstinspires.ftc.teamcode;
+
 import com.qualcomm.hardware.sparkfun.SparkFunOTOS;
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
@@ -65,9 +67,10 @@ public class CompetitionTeleOp extends LinearOpMode {
     // x = forward, y = left, h = rotation of the sensor
     private static final double OTOS_OFFSET_X = 0.0;
     private static final double OTOS_OFFSET_Y = 0.0;
-    private static final double OTOS_OFFSET_H = 0.0;
+    private static final double OTOS_OFFSET_H = 0;
     private static final double OTOS_LINEAR_SCALAR = 1.0;   // calibrate: see SparkFun docs
     private static final double OTOS_ANGULAR_SCALAR = 1.0;
+
 
     // --- Turret pivot position relative to robot center (in) ---
     private static final double TURRET_OFFSET_X = 0.0;      // forward

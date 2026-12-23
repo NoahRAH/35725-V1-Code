@@ -39,8 +39,8 @@ public class Constants {
     public static OTOSConfig localizerConfig = new OTOSConfig(c -> {
         c.name.set("otos");
         c.linearUnit.set(DistanceUnit.INCH);
-        c.linearScalar.set(1.0);      // placeholder until calibrated on tiles
-        c.angularScalar.set(1.0);     // placeholder until calibrated on tiles
+        c.linearScalar.set(1.0);
+        c.angularScalar.set(1.0);
         c.offset.set(new Pose(0.0, 0.0));
     });
 
